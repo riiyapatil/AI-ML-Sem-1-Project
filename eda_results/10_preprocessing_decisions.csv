@@ -1,0 +1,8 @@
+topic,evidence,proposed_action,status,
+Missing data,12 features exceed 90% missing in training,Compare keeping sparse features with indicators against removing them; fit imputers on training,Pending validation,
+Class balance,Training fraud rate: 3.5169%,"Evaluate average precision, ROC-AUC, precision/recall and confusion matrices; test class weights",Pending validation,
+Amounts,Training amount skewness: 17.639,Compare original and log amounts; scale suitable numeric inputs for neural network,Pending validation,
+Categories,See step 7 counts and validation unknown levels,Reserve missing/unknown categories; learn rare-category rules from training only,Pending validation,
+Outliers,See step 6 IQR flags and quantiles,Retain initially; do not treat statistical extremes as errors without evidence,Initial baseline choice,
+Identifiers,TransactionID is the join key,Keep for joins/split alignment and exclude from model predictors,Agreed rule,
+Correlations,See step 8 coefficients and paired row counts,Check redundancy; validate removal rather than dropping automatically,Pending validation,

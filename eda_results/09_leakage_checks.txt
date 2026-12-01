@@ -1,0 +1,9 @@
+Chronological splits use approximately 70/15/15 percent of rows.
+Equal timestamps stay together. Split IDs are saved for both models.
+Detailed EDA uses training only; unknown-category checks use validation features only.
+Holdout labels are not explored by these scripts.
+Exclude TransactionID and isFraud from predictors.
+Fit imputers, scalers, category vocabularies and feature selection on training only.
+Any resampling is training-only. Tune models and thresholds using validation.
+Repeated entities may cross time boundaries; TransactionID does not identify a person.
+Chronological splitting alone cannot prove every anonymous feature is leakage-free.

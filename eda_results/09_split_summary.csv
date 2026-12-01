@@ -1,0 +1,4 @@
+split,rows,time_start,time_end
+train,413378,86400.0,10437996.0
+validation,88581,10438003.0,13151840.0
+holdout,88581,13151880.0,15811131.0

@@ -1,0 +1,7 @@
+Anonymous features limit interpretation and feature-availability checks.
+Associations do not establish causation or future predictive value.
+Rare-category fraud rates can be unstable; read counts alongside rates.
+Numeric storage does not prove a feature is continuous. IQR flags can be misleading for codes/zero-heavy columns.
+Pairwise correlations use differing subsets because of missingness.
+No model has been trained here. Proposed transformations need validation.
+The competition test files are unlabelled and unused in this investigation.
